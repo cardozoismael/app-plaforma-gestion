@@ -1,0 +1,82 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.conteinerPrincipal{
+  background: linear-gradient(blue ,black);
+  margin: 0;
+  height: 100vh;
+}
+.titulo{
+  text-align: center;
+  margin: 0px;
+  color: white;
+  margin-bottom: 35px;
+  padding: 35px;
+}
+.conteiner{
+  width: 55vw;
+  height: 60vh;
+  margin: auto;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 10px 10px  ;
+}
+.subTitulo{
+  margin: 40px;
+  margin-bottom: 5px;
+}
+
+.inp{
+  height: 50px;
+  width: 60%;
+  border-radius: 15px;
+  padding-left: 25px;
+}
+.btn{
+  width: 140px;
+  height: 60px;
+  margin: 35px;
+  background-color: blue;
+  color: white;
+  border-radius: 15px;
+}
+.btn:hover{
+  background-color: rgb(0, 0, 255,0.6);
+}
+
+/*tabla*/
+
+.conteinerTabla{
+  width: 500px;
+  margin: 20px;
+  color: white;
+}
+.tituloTabla{
+  text-align: center;
+  color: white;
+}
+.table{
+  width: 90%;
+  border-collapse: collapse;
+  margin: auto;
+  margin-top: 20px;
+
+}
+.table th, .table td{
+  border: 1px solid #999999;
+  padding: 15px;
+  text-align: left; 
+  font-size: larger
+}
+.btnUsuario{
+  height: 27px;
+  width: 150px;
+  border-radius: 15px;
+  color: white;
+  background-color: blue;
+}

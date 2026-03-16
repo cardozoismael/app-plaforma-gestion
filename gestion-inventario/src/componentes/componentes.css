@@ -1,0 +1,246 @@
+.conteiner-producto{
+    width: 80%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    background-color: #999999;
+    border-radius: 10px;
+    margin-right: 35px;
+}
+.cards-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 300px;
+    width: 80%;
+}
+.cards{
+    width: 30%;
+    height: 200px;
+    background-color: #999999;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+
+}
+.card-titulo{
+    color: #fff;
+    margin-bottom: 10px;
+}
+.card-descripcion{
+    color: #fff;
+    font-size: 14px;
+    text-align: center;
+}
+
+.barra-lateral{
+    width: 300px;
+    min-height: 20vh;
+    background-color: gray;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    border-radius: 5px;
+}
+.barra-titulo{
+    color: #fff;
+    margin-bottom: 20px;
+}
+.btn-secciones{
+    width: 80%;
+    padding: 20px;
+    background-color: #999999;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin: 25px ;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn-secciones:hover{
+    background-color: #8d8b8b;
+}
+.tabla{
+    width: 80%;
+    min-height: 40vh;
+    max-height: 60vh;
+    border-collapse: collapse;
+    margin: 15px;
+    background-color: #999999;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+.tabla th, .tabla td{
+    border: 1px solid #ddd;
+    padding: 8px;
+    color: #fff;
+}
+
+/* Estilos para el modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-content {
+    width: 400px;
+    height: 400px;
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    z-index: 1000;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+.btn-cancelar {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: transparent;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+    color: red;
+}
+.btn-cancelar:hover {
+    color: rgb(158, 5, 5);
+}
+
+.btn-agregar{
+    width: 80%;
+    padding: 20px;
+    background-color: #999999;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin: 25px ;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn-agregar:hover{
+    background-color: #8d8b8b;
+}
+.inp{
+    width: 80%;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+.titulo-reportes{
+    margin-bottom: 60px;
+}
+
+.conteiner-empleado{
+    width: 80%;
+    border-collapse: collapse;
+    margin: 15px;
+    background-color: #999999;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+.titulo-empleados{
+    color: #fff;
+    text-align: center;
+}
+.empleados{
+    margin: auto;
+}
+
+.frm-empleado{
+    width: 80%;
+    height: 30px;
+    flex-direction: column;
+    align-items: center;
+    background-color: white;
+    border-radius: 10px;
+    padding: 20px;
+    margin: auto;
+    margin-bottom: 40px;
+}
+.inp-empleado{
+    width: 15%;
+    padding: 10px;
+    margin-left: 90px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: center;
+}
+.btn-agregar-empleado{
+    width: 15%;
+    padding: 10px;
+    background-color: #999999;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin-left: 80px ;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn-agregar-empleado:hover{
+    background-color: #8d8b8b;
+}
+.btn-acciones{
+    width: auto;
+    height: 30px;
+    background-color: #999999;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.btn-acciones:hover{
+    background-color: #8d8b8b;
+}
+.conteiner-reportes{
+    width: 80%;
+    border-collapse: collapse;
+    margin: 15px;
+    background-color: #999999;
+    border-radius: 10px;
+    overflow-y: auto;
+}
+.titulo-reportes{
+    color: #000000;
+    text-align: center;
+}
+.reportes{
+    margin: auto;
+    text-align: center;
+}
+.btn-reporte{
+    width:auto;
+    background-color: #999999;
+    color: #000000;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    margin: auto;
+}
+.btn-reporte:hover{
+    background-color: #8d8b8b;
+    color: #fff;
+}

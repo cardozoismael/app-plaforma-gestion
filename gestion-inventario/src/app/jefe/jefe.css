@@ -1,0 +1,26 @@
+.conteiner-contenido{
+    display: flex;
+    flex-direction: row;
+}
+h1{
+    margin-left: 30px;
+}
+.conteiner-jefe{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.btn{
+    width: 150px;
+    height: 60px;
+    background-color: #8b8b8b;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 20px
+}
+.btn:hover{
+    background-color: #5e5e5e;
+}  

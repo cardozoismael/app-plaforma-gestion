@@ -1,0 +1,41 @@
+.conteiner-contenido{
+    display: flex;
+    flex-wrap: wrap;
+}
+h1{
+    margin-left: 105px;
+}
+.barra-lateral{
+    width: 90vw;
+    margin: auto;
+    flex-direction: row;
+    height: 15vh;
+}
+.barra-contenido{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+}
+
+.btn-secciones{
+    width: 60%;
+    padding: 20px;
+    background-color: #999999;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    margin: 25px ;
+    cursor: pointer;
+    font-size: 16px;
+}
+.tabla{
+    width: 90%;
+    max-height: 60vh;
+    border-collapse: collapse;
+    margin: 15px auto;
+    background-color: #999999;
+    border-radius: 10px;
+    overflow-y: auto;
+}

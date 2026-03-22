@@ -4,9 +4,11 @@ body{
   font-family: Arial, Helvetica, sans-serif;
 }
 .conteinerPrincipal{
-  background: linear-gradient(blue ,black);
+  background-image:url("/repositorio-de-datos.png");
   margin: 0;
   height: 100vh;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 .titulo{
   text-align: center;
